@@ -12,7 +12,7 @@ endif
 ;; Misc Defines
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
-!i_read_the_readme	= 0	;Set it to 1 to be able to insert the patch.
+!i_read_the_readme	= 1	;Set it to 1 to be able to insert the patch.
 				;I hope you did read the readme.
 
 !enable_projectile_dma	= 1	;Enable the ASM hacks to make possible use DMA to upload the projectile tiles
@@ -31,7 +31,7 @@ endif
 !clear_7E2000		= 1	;Clear Mario GFX from RAM. Needs to be 0 if using Dynamic Z or the Mode 7 Game Over patch.
 				;1 = enable, 0 = disable
 				
-!better_powerdown	= 0	;Set it to 1 if you want to use a powerdown effect similar to Super Mario Bros. 3
+!better_powerdown	= 1	;Set it to 1 if you want to use a powerdown effect similar to Super Mario Bros. 3
 				
 !disable_drop_item	= 0	;If 1 then the reserve item will NOT drop if you get hurt
 !drop_item_if_big	= 1	;If the above is 0, this one is unused.
